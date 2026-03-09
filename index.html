@@ -1,61 +1,263 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Hunter Z Extinction</title>
-
 <style>
-body{
-background:#0f0f0f;
-color:white;
-font-family:Arial;
-text-align:center;
-padding-top:80px;
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
 }
 
-.box{
-background:#1e1e1e;
-width:420px;
-margin:auto;
-padding:40px;
-border-radius:10px;
+body {
+font-family: Arial, sans-serif;
+background: #0b0b0b;
+color: white;
+line-height: 1.6;
 }
 
-button{
-padding:15px 30px;
-font-size:18px;
-background:red;
-border:none;
-color:white;
-border-radius:6px;
-cursor:pointer;
+header {
+min-height: 100vh;
+background:
+linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 20px;
 }
 
-button:hover{
-background:#cc0000;
+.hero {
+max-width: 900px;
+}
+
+.hero h1 {
+font-size: 60px;
+margin-bottom: 10px;
+color: #ff4d2d;
+text-shadow: 0 0 20px rgba(255, 77, 45, 0.4);
+}
+
+.hero h2 {
+font-size: 28px;
+margin-bottom: 20px;
+color: #ffffff;
+}
+
+.hero p {
+font-size: 18px;
+max-width: 700px;
+margin: 0 auto 30px;
+color: #dddddd;
+}
+
+.buttons {
+display: flex;
+gap: 15px;
+justify-content: center;
+flex-wrap: wrap;
+margin-bottom: 25px;
+}
+
+.btn {
+display: inline-block;
+padding: 15px 28px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+transition: 0.2s ease;
+}
+
+.btn-download {
+background: #ff4d2d;
+color: white;
+}
+
+.btn-download:hover {
+background: #e63e20;
+transform: scale(1.03);
+}
+
+.btn-discord {
+background: #5865F2;
+color: white;
+}
+
+.btn-discord:hover {
+background: #4752c4;
+transform: scale(1.03);
+}
+
+.warning {
+color: #ffcc66;
+font-size: 15px;
+}
+
+section {
+padding: 70px 20px;
+}
+
+.container {
+max-width: 1100px;
+margin: auto;
+}
+
+.section-title {
+font-size: 36px;
+margin-bottom: 20px;
+text-align: center;
+color: #ff4d2d;
+}
+
+.about {
+text-align: center;
+color: #d9d9d9;
+max-width: 850px;
+margin: auto;
+font-size: 18px;
+}
+
+.info-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 20px;
+margin-top: 35px;
+}
+
+.info-box {
+background: #171717;
+border: 1px solid #2a2a2a;
+border-radius: 12px;
+padding: 25px;
+text-align: center;
+box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.info-box h3 {
+color: #ff4d2d;
+margin-bottom: 10px;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 20px;
+margin-top: 35px;
+}
+
+.gallery img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+border-radius: 12px;
+border: 1px solid #2a2a2a;
+transition: 0.2s ease;
+}
+
+.gallery img:hover {
+transform: scale(1.02);
+}
+
+footer {
+background: #111;
+text-align: center;
+padding: 25px 15px;
+color: #aaa;
+border-top: 1px solid #222;
+}
+
+@media (max-width: 700px) {
+.hero h1 {
+font-size: 38px;
+}
+
+.hero h2 {
+font-size: 22px;
+}
+
+.hero p {
+font-size: 16px;
+}
 }
 </style>
-
 </head>
-
 <body>
 
-<div class="box">
-
+<header>
+<div class="hero">
 <h1>Hunter Z Extinction</h1>
+<h2>Serveur Minecraft Zombie Apocalypse RP</h2>
+<p>
+Plonge dans un monde détruit par l’infection. Survis, explore, loot, affronte les morts-vivants
+et rejoins une aventure multijoueur immersive avec notre modpack officiel.
+</p>
 
-<h2>Modpack Officiel</h2>
-
-<p>Version : 1.0</p>
-
-<a href="LIEN_DU_MODPACK">
-
-<button>Télécharger le Modpack</button>
-
-</a>
-
-<p>⚠️ Supprimez l'ancien modpack avant installation</p>
-
+<div class="buttons">
+<a class="btn btn-download" href="Hunter-Z-Extinction-server-FRENCH-RP-1.0.zip">📦 Télécharger le Modpack</a>
+<a class="btn btn-discord" href="LIEN_DE_TON_DISCORD">💬 Rejoindre le Discord</a>
 </div>
+
+<p class="warning">⚠️ Pense à supprimer l’ancien modpack avant installation.</p>
+</div>
+</header>
+
+<section>
+<div class="container">
+<h2 class="section-title">À propos du serveur</h2>
+<p class="about">
+Hunter Z Extinction est un serveur Minecraft orienté survie, apocalypse zombie et roleplay.
+Le serveur propose une expérience immersive avec un univers sombre, des mods, du loot,
+du danger permanent et une progression pensée pour les joueurs qui aiment la tension et l’exploration.
+</p>
+</div>
+</section>
+
+<section style="background:#101010;">
+<div class="container">
+<h2 class="section-title">Informations utiles</h2>
+
+<div class="info-grid">
+<div class="info-box">
+<h3>Version</h3>
+<p>1.0</p>
+</div>
+
+<div class="info-box">
+<h3>Modpack</h3>
+<p>Cursed Walking</p>
+</div>
+
+<div class="info-box">
+<h3>Ambiance</h3>
+<p>Zombie Apocalypse RP</p>
+</div>
+
+<div class="info-box">
+<h3>Installation</h3>
+<p>Télécharge le pack puis suis les instructions sur Discord</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">Images du serveur</h2>
+
+<div class="gallery">
+<img src="LIEN_IMAGE_1" alt="Image du serveur 1">
+<img src="LIEN_IMAGE_2" alt="Image du serveur 2">
+<img src="LIEN_IMAGE_3" alt="Image du serveur 3">
+</div>
+</div>
+</section>
+
+<footer>
+<p>© Hunter Z Extinction - Serveur Minecraft Moddé</p>
+</footer>
 
 </body>
 </html>
